@@ -13,4 +13,22 @@ En esta wiki intentaremos explicar de una manera extensa los comandos que vamos 
 [log](#log)
 [reset](#reset)
 
-<a name="#init">`git init`</a>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+<a name="init"></a>
+`git init`
