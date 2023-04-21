@@ -32,3 +32,6 @@ En esta wiki intentaremos explicar de una manera extensa los comandos que vamos 
 
 <a name="init"></a>
 `git init`
+
+<a name="clone"></a>
+`git clone`
