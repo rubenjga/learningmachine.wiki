@@ -13,25 +13,29 @@ En esta wiki intentaremos explicar de una manera extensa los comandos que vamos 
 * [log](#log)
 * [reset](#reset)
 
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
 <a name="init"></a>
 `git init`
 
 <a name="clone"></a>
 `git clone`
+
+<a name="config"></a>
+`git config`
+
+<a name="status"></a>
+`git status`
+
+<a name="add"></a>
+`git add`
+
+<a name="checkout"></a>
+`git checkout`
+
+<a name="branch"></a>
+`git branch`
+
+<a name="log"></a>
+`git log`
+
+<a name="reset"></a>
+`git reset`
