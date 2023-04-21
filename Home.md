@@ -2,6 +2,18 @@
 
 En esta wiki intentaremos explicar de una manera extensa los comandos que vamos utilizando en entorno Git y Github. A continuación se muestra un índice de los comandos que hemos utilizado hasta la fecha.
 
-[init](#init) - clone - config - status - add - checkout - branch - log - reset
+**Índice de comandos**
+[init](#init)
+[clone](#clone)
+[config](#config)
+[status](#status)
+[add](#add)
+[checkout](#checkout)
+[branch](#branch)
+[log](#log)
+[reset](#reset)
+
+
+
 
 [init](#init)
