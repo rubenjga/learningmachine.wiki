@@ -13,26 +13,4 @@ En esta wiki intentaremos explicar de una manera extensa los comandos que vamos 
 [log](#log)
 [reset](#reset)
 
-
-
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-<br>/
-
 [init](#init)
