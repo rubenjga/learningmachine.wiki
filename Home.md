@@ -15,5 +15,24 @@ En esta wiki intentaremos explicar de una manera extensa los comandos que vamos 
 
 
 
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
+<br>/
 
 [init](#init)
